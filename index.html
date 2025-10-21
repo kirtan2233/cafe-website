@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Café Aroma</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">☕ Café Aroma</div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#menu">Menu</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="home" class="hero">
+    <h1>Welcome to Café Aroma</h1>
+    <p>Delicious coffee, cozy atmosphere, unforgettable moments</p>
+    <button onclick="alert('Welcome to Café Aroma!')">Order Now</button>
+  </section>
+
+  <section id="menu">
+    <h2>Our Menu</h2>
+    <div class="menu-items">
+      <div class="item">
+        <h3>Espresso</h3>
+        <p>Strong and bold coffee to start your day.</p>
+      </div>
+      <div class="item">
+        <h3>Cappuccino</h3>
+        <p>Creamy and frothy delight with chocolate dusting.</p>
+      </div>
+      <div class="item">
+        <h3>Latte</h3>
+        <p>Smooth coffee with milk and a touch of art.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p>Café Aroma is your cozy corner for coffee, friends, and good vibes. Opened in 2025, we serve love in every cup!</p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <form onsubmit="submitForm(event)">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    &copy; 2025 Café Aroma. All rights reserved.
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
