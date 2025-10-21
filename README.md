@@ -21,6 +21,5 @@ This project is part of Practical 3 for deploying web applications using GitHub 
 
 ## 🚀 Live Demo
 
-Check out the live website here: [Café Aroma](https://cafe-website.vercel.app)
+Check out the live website here: (https://cafe-website-eight-amber.vercel.app/)
 
-## 📂 Folder Structure
